@@ -1,0 +1,16 @@
+{
+    "name": "full_stack_absent",
+    "version": "1.0.0",
+    "description": "Full stack project with Rust backend and Flutter frontend",
+    "scripts": {
+        "copy-env": "node scripts/copyenv.js",
+        "backend": "cd backend && go run .",
+        "frontend": "npm run copy-env && cd frontend && flutter run  -d windows",
+        "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+    },
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "concurrently": "^9.2.1"
+    }
+}
